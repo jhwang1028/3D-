@@ -1,0 +1,30 @@
+{
+  "raw": {
+    "missing_points": 43,
+    "p95_acceleration_m_s2": 84.33713925060513
+  },
+  "interpolated": {
+    "missing_points": 13,
+    "p95_acceleration_m_s2": 84.33713925060513
+  },
+  "smoothed": {
+    "missing_points": 13,
+    "p95_acceleration_m_s2": 34.64422280340773
+  },
+  "matched_triplets": 11399,
+  "frames": 350,
+  "joints": 33,
+  "detected_frames": 350,
+  "sampling_axis": "time_s",
+  "visibility": 0.5,
+  "max_gap": 2,
+  "window": 5,
+  "cut_frames": [],
+  "total_points": 11550,
+  "filled_points": 30,
+  "fps": 29.97002967062936,
+  "example_joint": 27,
+  "example_axis": "y",
+  "raw_range_m": 1.5707025527954102,
+  "smoothed_range_m": 1.5714917813028597
+}

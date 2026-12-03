@@ -1,0 +1,4 @@
+clip,actual,predicted
+preparation_02,preparation,takeoff
+takeoff_02,takeoff,takeoff
+airborne_02,airborne,airborne
